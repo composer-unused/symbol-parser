@@ -3,6 +3,7 @@
     "description": "Toolkit to parse symbols from a composer package",
     "license": "MIT",
     "type": "library",
+    "abandoned": "Reintegrated into icanhazstring/composer-unused",
     "keywords": [
         "composer",
         "symbol",
